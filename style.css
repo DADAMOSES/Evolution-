@@ -1,0 +1,36 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: Arial, sans-serif; line-height: 1.7; color: #18312b; background: #f5f8f5; }
+.hero { background: linear-gradient(135deg, #103c34, #1f6a55); color: white; min-height: 520px; }
+nav { max-width: 1100px; margin: auto; padding: 22px 25px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.25rem; font-weight: 800; }
+.nav-links { display: flex; gap: 24px; }
+.nav-links a { color: white; text-decoration: none; font-weight: 600; }
+.hero-content { max-width: 900px; margin: 70px auto 0; padding: 0 25px; text-align: center; }
+.eyebrow { letter-spacing: 3px; font-size: .78rem; font-weight: 800; opacity: .8; margin-bottom: 12px; }
+.hero h1 { font-size: clamp(2.4rem, 7vw, 5rem); line-height: 1.05; margin-bottom: 22px; }
+.hero-content > p:not(.eyebrow) { max-width: 700px; margin: 0 auto 30px; font-size: 1.08rem; }
+.button { display: inline-block; padding: 12px 20px; background: white; color: #155442; border-radius: 30px; text-decoration: none; font-weight: 800; }
+.section { max-width: 1100px; margin: auto; padding: 75px 25px; }
+.section h2 { font-size: 2.3rem; margin-bottom: 30px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.card { background: white; padding: 28px; border-radius: 18px; box-shadow: 0 8px 25px rgba(0,0,0,.07); }
+.icon { font-size: 2.4rem; margin-bottom: 10px; }
+.card h3 { margin-bottom: 10px; font-size: 1.35rem; }
+.card p { color: #53635f; margin-bottom: 18px; }
+.card button { border: 0; background: #1f6a55; color: white; padding: 9px 15px; border-radius: 20px; font-weight: 700; cursor: pointer; }
+.highlight { background: #dfeee8; padding: 65px 25px; }
+.highlight > div { max-width: 900px; margin: auto; }
+.highlight h2 { font-size: 2.2rem; max-width: 700px; margin-bottom: 12px; }
+.about { text-align: center; max-width: 850px; }
+.about .student { margin-top: 25px; padding: 20px; background: white; border-radius: 14px; }
+footer { text-align: center; padding: 25px; background: #103c34; color: white; }
+.modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.65); align-items: center; justify-content: center; padding: 20px; }
+.modal-box { background: white; max-width: 650px; padding: 35px; border-radius: 20px; position: relative; }
+.modal-box h2 { margin-bottom: 15px; }
+.close { position: absolute; top: 10px; right: 15px; border: 0; background: none; font-size: 2rem; cursor: pointer; }
+@media (max-width: 760px) {
+  .nav-links { gap: 12px; font-size: .9rem; }
+  .cards { grid-template-columns: 1fr; }
+  .hero { min-height: 500px; }
+}

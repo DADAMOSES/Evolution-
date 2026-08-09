@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evolution: The Story of Life — a student science blog about evolution, natural selection and adaptation.">
+  <title>Evolution — The Story of Life</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="logo">🧬 Evolution Hub</div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+      </div>
+    </nav>
+
+    <section id="home" class="hero-content">
+      <p class="eyebrow">SCIENCE BLOG</p>
+      <h1>Evolution: The Story of Life</h1>
+      <p>Discover how living organisms change over generations through variation, inheritance, natural selection and other evolutionary processes.</p>
+      <a class="button" href="#articles">Explore the articles</a>
+    </section>
+  </header>
+
+  <main>
+    <section id="articles" class="section">
+      <p class="eyebrow">FEATURED TOPICS</p>
+      <h2>Explore Evolution</h2>
+
+      <div class="cards">
+        <article class="card">
+          <div class="icon">🌱</div>
+          <h3>What Is Evolution?</h3>
+          <p>Evolution is the change in inherited characteristics of populations across generations. It helps explain the diversity of life on Earth.</p>
+          <button onclick="showMore('evolution')">Read more</button>
+        </article>
+
+        <article class="card">
+          <div class="icon">🐦</div>
+          <h3>Natural Selection</h3>
+          <p>Natural selection occurs when inherited traits affect an organism's ability to survive and reproduce in its environment.</p>
+          <button onclick="showMore('selection')">Read more</button>
+        </article>
+
+        <article class="card">
+          <div class="icon">🦴</div>
+          <h3>Evidence for Evolution</h3>
+          <p>Fossils, comparative anatomy, embryology, genetics and molecular evidence provide different lines of evidence for evolution.</p>
+          <button onclick="showMore('evidence')">Read more</button>
+        </article>
+
+        <article class="card">
+          <div class="icon">🧬</div>
+          <h3>Variation & Mutation</h3>
+          <p>Genetic variation gives populations differences that can be acted upon by natural selection and other evolutionary forces.</p>
+          <button onclick="showMore('variation')">Read more</button>
+        </article>
+
+        <article class="card">
+          <div class="icon">🦎</div>
+          <h3>Adaptation</h3>
+          <p>An adaptation is an inherited characteristic that can improve an organism's survival or reproduction in a particular environment.</p>
+          <button onclick="showMore('adaptation')">Read more</button>
+        </article>
+
+        <article class="card">
+          <div class="icon">🧑‍🔬</div>
+          <h3>Human Evolution</h3>
+          <p>Human evolution is the long-term process through which our lineage changed from earlier ancestral populations to modern humans.</p>
+          <button onclick="showMore('human')">Read more</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="highlight">
+      <div>
+        <p class="eyebrow">KEY IDEA</p>
+        <h2>Populations evolve, not individual organisms.</h2>
+        <p>An individual is born with particular characteristics. Evolution happens when the inherited characteristics of a population change in frequency over generations.</p>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <p class="eyebrow">ABOUT THIS BLOG</p>
+      <h2>Learning Science Through Evolution</h2>
+      <p>This educational blog was created to present basic concepts of evolution in a simple and accessible way. It introduces natural selection, variation, evidence for evolution, adaptation and human evolution.</p>
+      <p class="student">Prepared for <strong>OOU-STE 262</strong><br>
+      Student: <strong>[Your Name]</strong><br>
+      Matric No.: <strong>[Your Matric Number]</strong></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Evolution Hub · OOU-STE 262 Science Blogsite</p>
+  </footer>
+
+  <div id="modal" class="modal" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="close" onclick="closeModal()">×</button>
+      <h2 id="modal-title"></h2>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
